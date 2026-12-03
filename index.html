@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#223965">
+<title>bescode 業種別営業デモ</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#223965;--orange:#F79A2B;--blue:#52A0D6;--ink:#1E293B;--muted:#50647e;--border:#DCE4EE;font:16px/1.6 system-ui,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:var(--ink)}
+body{margin:0;background:#EDF2F7}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+.masthead{background:var(--navy);color:white;border-top:5px solid var(--orange);padding:28px 0 32px}
+.masthead .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.brand{font-weight:850;font-size:25px;letter-spacing:-.04em;line-height:1}
+.brand::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-left:4px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,4vw,40px);line-height:1.25;letter-spacing:-.035em}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:19px 0}
+nav a{display:inline-flex;align-items:center;min-height:42px;border:1px solid #c1d5e7;border-radius:8px;background:#fff;padding:6px 12px;color:var(--navy);font-size:14px;font-weight:700;text-decoration:none}
+a:focus-visible{outline:3px solid #2678b1;outline-offset:2px}
+nav a:hover{background:#e0f0fc}
+.catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-bottom:32px}
+section{min-width:0;background:white;border:1px solid var(--border);border-radius:15px;overflow:hidden;box-shadow:0 5px 16px #2239650d;scroll-margin-top:12px}
+section header{border-top:4px solid var(--blue);padding:12px 16px;background:#f6f9fc}
+h2{font-size:19px;line-height:1.25;color:var(--navy)}
+section header p{font-size:13px;color:var(--muted);margin-top:3px}
+ul{list-style:none;padding:0;margin:0}
+li+li{border-top:1px solid var(--border)}
+li a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;padding:11px 15px;color:var(--navy);text-decoration:none}
+li a:hover{background:#eef6fc}
+li a:focus-visible{outline-offset:-4px}
+strong,small{display:block}
+small{font-size:13px;color:var(--muted);margin-top:2px}
+.arrow{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;background:#edf6fc;color:#205781;font-weight:800}
+li a:hover .arrow{background:var(--orange);color:#342305}
+@media(max-width:700px){.catalog{grid-template-columns:1fr}.wrap{padding:0 14px}.masthead{padding:23px 0}}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="wrap"><div class="brand">bescode</div><h1>業種別営業デモ</h1></div></header>
+<main class="wrap">
+<nav aria-label="業種"><a href="#salon">美容室</a><a href="#gym">フィットネスジム</a><a href="#clinic">クリニック</a><a href="#cafe">カフェ</a></nav>
+<div class="catalog"><section id="salon"><header><h2>美容室</h2><p>髪のアトリエ 透糸</p></header><ul><li><a href="salon/01.html"><span><strong>指名予約と空き枠</strong><small>電話・LINE・ネットの予約を担当者別・席別に一覧し、指名担当と席の空きをその場で確認して予約登録する。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="salon/02.html"><span><strong>前回の仕上がりメモ</strong><small>お客さま名で検索し、直近の施術・カラー配合・好みのメモをどのスタッフでもすぐ確認・追記できるようにする。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="salon/03.html"><span><strong>次回来店のお声かけ</strong><small>来店目安を過ぎたお客さまから予約済み・案内不要を自動で除き、LINEで送る案内文をコピーして連絡状況を管理する。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="salon/04.html"><span><strong>キャンセル待ち</strong><small>キャンセルで空いた枠を選ぶと条件に合う待ち客を受付順に表示し、連絡結果と辞退時の次候補切り替えを迷わず行う。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="salon/05.html"><span><strong>施術と店販の売上</strong><small>レジ明細ファイルを取り込み、未分類商品を「施術」「店販」に振り分けて日別売上を即座に集計し、重複取り込みも防ぐ。</small></span><span class="arrow" aria-hidden="true">→</span></a></li></ul></section><section id="gym"><header><h2>フィットネスジム</h2><p>ジム 峰つばめ</p></header><ul><li><a href="gym/01.html"><span><strong>足が遠のいた会員への声かけ</strong><small>入館履歴を取り込み、店舗の基準に当てはまる来館減少会員から休会者を除いて抽出し、声かけ履歴と次回確認日を管理する。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="gym/02.html"><span><strong>体験予約とその後の連絡</strong><small>当日の体験予約を「体験済み」へ更新し、お客さま希望の連絡日時と担当を引き継ぎ一覧へ残して対応漏れを防ぐ。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="gym/03.html"><span><strong>レッスンの空きと繰り上げ</strong><small>クラスの定員・予約数・キャンセル待ちを一画面で確認し、欠席登録から待ち1番への案内・参加確定までを完結する。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="gym/04.html"><span><strong>回数券の残りと期限</strong><small>受付で会員番号から回数券の残数と有効期限を即確認し、1回消化・誤操作の取り消し・期限切れの警告を行う。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="gym/05.html"><span><strong>会員の継続と休会</strong><small>月初在籍者を基準に月末の在籍・休会・退会と継続率を同じ定義で可視化し、当月入会や休会の扱いも店舗ルールに合わせて切り替える。</small></span><span class="arrow" aria-hidden="true">→</span></a></li></ul></section><section id="clinic"><header><h2>クリニック</h2><p>こもれ丘ふた葉クリニック</p></header><ul><li><a href="clinic/01.html"><span><strong>今日の受付と待ち状況</strong><small>受付と案内担当が同じ画面で待ち人数・呼び出し状態を共有し、順番調整と患者向け院内表示の切り替えを行う。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="clinic/02.html"><span><strong>初診・再診の予約枠</strong><small>初診20分・再診10分など医院の枠ルールと締切済み枠を可視化し、電話での予約変更時に重なりを防ぎつつ既存ツール反映用一覧を出す。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="clinic/03.html"><span><strong>次回予約の確認待ち</strong><small>会計時に次回日程を決められなかった患者の案内時期・連絡希望日・担当を登録し、確認待ちから予約確定まで引き継ぐ。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="clinic/04.html"><span><strong>予約前日の連絡</strong><small>翌日予約のうち連絡希望者だけを抽出し、変更後の正しい時刻で案内・結果記録を行い、再変更時の再連絡漏れも防ぐ。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="clinic/05.html"><span><strong>時間帯ごとの待ち時間</strong><small>受付から最初の呼び出しまでの時間を時間帯別（件数・中央値）で集計し、混雑時間帯と個別明細を院長・受付で振り返る。</small></span><span class="arrow" aria-hidden="true">→</span></a></li></ul></section><section id="cafe"><header><h2>カフェ</h2><p>喫茶 あわ麦と月匙</p></header><ul><li><a href="cafe/01.html"><span><strong>空席と順番待ち</strong><small>各テーブルの状態と待ち組の人数を同時に確認し、空いた席に合う組の案内と順番前後時の理由メモを残す。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="cafe/02.html"><span><strong>今日の残りと売り切れ</strong><small>焼き菓子の仕込み・取り置き・販売済みをリアルタイム計算し、残り1個からの売り切れ切替と厨房の追加登録を店頭へ共有する。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="cafe/03.html"><span><strong>持ち帰りの受け渡し</strong><small>電話・LINEで受けた持ち帰り予約を受取時刻順に並べ、厨房の準備状況と店頭でのお渡し、同姓客の取り違え防止を行う。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="cafe/04.html"><span><strong>売れ残りと翌日の仕込み</strong><small>レジ明細の販売数と閉店時の廃棄数を前週同曜日と並べて見比べ、店長が翌日の仕込み予定数を根拠を持って決める。</small></span><span class="arrow" aria-hidden="true">→</span></a></li><li><a href="cafe/05.html"><span><strong>常連さんのスタンプ</strong><small>紙カード不要で会員番号からスタンプ数と特典履歴を確認し、会計番号ごとの二重付与を防ぎながらスタンプ付与と特典交換を行う。</small></span><span class="arrow" aria-hidden="true">→</span></a></li></ul></section></div>
+</main>
+</body>
+</html>
