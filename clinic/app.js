@@ -215,7 +215,7 @@ function reminders() {
   const labels = ['すべて', '要連絡', '連絡済み', '連絡希望なし'];
   const row = getReminder(state.reminder);
   const [id, time, preference, , status] = row;
-  const notice = `こもれ丘ふた葉クリニック・青葉台院です。明日12月4日（金）のご予約時刻${id === 'R118' ? `が【${time}】に変更となっております。変更後のお時間でお間違いのないようご来院ください。` : `は【${time}】です。`}ご不明点はお電話にてお知らせください。`;
+  const notice = `ふた葉クリニック・青葉台院です。明日12月4日（金）のご予約時刻${id === 'R118' ? `が【${time}】に変更となっております。変更後のお時間でお間違いのないようご来院ください。` : `は【${time}】です。`}ご不明点はお電話にてお知らせください。`;
   const subset = mode => rows.filter(item => !mode || (mode === 1 ? needsContact(item) : item[4] === labels[mode]));
   const history = state.reminderLogs[id] ?? [];
   return split(card(`2026年12月4日（金）の予約（${rows.length}件）`, tabs(labels.map((label, i) => `${label} (${subset(i).length})`), filter,
