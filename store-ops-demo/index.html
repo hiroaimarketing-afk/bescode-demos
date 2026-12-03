@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151e35">
+  <title>Lune Desk | Bescode 店舗運営デモ</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="schedule.css">
+  <script defer src="model.js"></script>
+  <script defer src="schedule-poster.js"></script>
+  <script defer src="schedule.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <aside class="sidebar">
+    <div class="brand"><span class="brandmark" aria-hidden="true">☾</span><div><b>Lune Desk</b><small>by Bescode</small></div></div>
+    <div class="shop"><i aria-hidden="true">L</i><div><strong>喫茶リュヌ</strong><small>秋葉原店</small></div></div>
+    <nav id="nav" aria-label="業務メニュー"></nav>
+    <div class="sidefoot"><span class="demo-dot"></span>営業デモ <span>／ 架空店舗</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span class="crumb">店舗運営 <em>/</em> <strong id="crumb"></strong></span><span class="business-date">営業日 <b>2026.11.25</b></span><span class="user-icon" aria-hidden="true">店</span><span class="owner">店長</span></header>
+    <main id="main" tabindex="-1"></main>
+    <footer>喫茶リュヌ 秋葉原店 <span>Bescode 営業デモ · 再読み込みで初期状態に戻ります</span></footer>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
