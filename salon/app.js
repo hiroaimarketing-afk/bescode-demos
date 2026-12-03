@@ -85,7 +85,7 @@ function dashboard() {
     ['要対応','15時のキャンセル枠をご案内',waitingDone ? '糸澄 まどか・60分枠（2番席）／案内対応が完了しました' : `糸澄 まどか・60分枠（2番席）／お待ち候補 ${candidates.length}人`,'#waitlist?slot=0','キャンセル待ちへ',waitingDone],
     ['要確認',unresolved.length ? `来店の目安を過ぎた方が${unresolved.length}人います` : '来店のお声かけの対応が完了しました',
       unresolved.length ? `${unresolved[0][0]}様は前回から${parseInt(unresolved[0][3],10)}日経過しています` : '未対応のお客さまは0人です','#outreach?filter=initial','未対応を見る',!unresolved.length],
-    ['未設定',unclassified ? '売上区分が未設定の商品が1品あります' : '透糸バームの売上区分を設定しました','透糸バーム（2,400円）／伝票 B014','#sales?id=B014','伝票を開く',!unclassified]
+    ['未設定',unclassified ? '売上区分が未設定の商品が1品あります' : 'ひだまりバームの売上区分を設定しました','ひだまりバーム（2,400円）／伝票 B014','#sales?id=B014','伝票を開く',!unclassified]
   ]);
   const updates = data.updates.slice(0,4).map(row => {
     const day = Object.keys(dates).find(key => row[1].startsWith(dates[key][0].split('（')[0]));
@@ -209,8 +209,8 @@ function outreach(params) {
   const [name,menu,goal,days,next,status] = current;
   const isRito = name === '霞野 りと';
   const history = data.contacts[name] || [];
-  const message = isRito ? '霞野 りと様\n髪のアトリエ 透糸・清澄白河店です。前回の根元カラーから約7週間が経ちました。そろそろ根元の伸びが気になる頃かと存じます。12月中旬のご予約も承っておりますので、ご都合のよいお日にちがありましたらお気軽にご返信ください。' :
-    `${name}様\n髪のアトリエ 透糸・清澄白河店です。次回の${menu}のご予約を承っております。ご都合のよいお日にちがありましたらお気軽にご返信ください。`;
+  const message = isRito ? '霞野 りと様\n髪のアトリエ ひだまり・清澄白河店です。前回の根元カラーから約7週間が経ちました。そろそろ根元の伸びが気になる頃かと存じます。12月中旬のご予約も承っておりますので、ご都合のよいお日にちがありましたらお気軽にご返信ください。' :
+    `${name}様\n髪のアトリエ ひだまり・清澄白河店です。次回の${menu}のご予約を承っております。ご都合のよいお日にちがありましたらお気軽にご返信ください。`;
   const overview = `<div class="summary">${chip(status,status === '未対応' ? 'warm' : 'good')}${isRito ? ' ' + chip(staff[0],'staff') : ''}
     <p>前回：${menu}${isRito ? '（2026/10/14）' : ''} ／ 目安：${goal}<br>経過：${isRito ? '52日（目安を7日超過）' : days} ／ ${isRito ? '希望連絡先：LINE' : '次回予約：' + next}</p></div>`;
   const record = nextStatus => {
@@ -312,7 +312,7 @@ function sales(params) {
     <label class="check"><input type="radio" name="category" value="店販" checked>店販</label></div>${submitButton('区分を確定する')}`,values => {
       unresolved[5] = values.get('category');
       render();
-      toast('透糸バームの売上区分を確定しました');
+      toast('ひだまりバームの売上区分を確定しました');
     })) : '';
   const importPanel = panel('レジ明細ファイルの取り込み（見本）',`<p class="summary"><strong>pos_20261205_1330.csv</strong><br>
     2伝票：B014［登録済み］・B015［新規／桐生しほ・カット 6,000円］</p><div class="block">${button('見本ファイルを取り込む',() => {
