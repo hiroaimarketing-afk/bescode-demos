@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#223965">
+  <title>月匙カフェデスク | Bescode</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="ui.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="mark" aria-hidden="true">☕</span><div><strong>月匙カフェデスク</strong><small>by Bescode</small></div></div>
+    <div class="shop"><strong>喫茶 あわ麦と月匙</strong><small>蔵前店</small><span class="open"><i></i>営業中</span></div>
+    <nav aria-label="業務メニュー"></nav>
+    <div class="sidefoot"><a href="../index.html">← 業種別営業デモ</a><button id="reset" type="button">デモデータを初期状態に戻す</button></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span>店舗運営 <span class="separator">/</span> <strong id="crumb"></strong></span><div><time datetime="2026-12-03T15:00">2026年12月3日（木）15:00</time><span class="role">店長</span></div></header>
+    <main aria-labelledby="crumb"></main>
+  </div>
+  <div id="toast" role="status"></div>
+</body>
+</html>
